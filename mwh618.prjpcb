@@ -482,7 +482,7 @@ UniqueId=bd9ee1ab-105a-4def-b10b-dc72fdf41f2a
 Description=main
 AllowFabrication=0
 ParameterCount=0
-VariationCount=16
+VariationCount=20
 Variation1=Designator=R?|UniqueId=\SMGXFTPK\DFJAIGWS\FXKRINQJ|Kind=1|AlternatePart=
 Variation2=Designator=R1017|UniqueId=\SMGXFTPK\JLAPMZGQ\AWPJFTIN|Kind=1|AlternatePart=
 Variation3=Designator=R1016|UniqueId=\SMGXFTPK\JLAPMZGQ\ANSDALRK|Kind=1|AlternatePart=
@@ -499,6 +499,10 @@ Variation13=Designator=R1700|UniqueId=\SMGXFTPK\NSHXDVZM\JNIJDYFH|Kind=1|Alterna
 Variation14=Designator=C603|UniqueId=\SMGXFTPK\DFJAIGWS\NSFTYXEO|Kind=1|AlternatePart=
 Variation15=Designator=R1001|UniqueId=\SMGXFTPK\JLAPMZGQ\KYUZMSBM|Kind=1|AlternatePart=
 Variation16=Designator=R1018|UniqueId=\SMGXFTPK\JLAPMZGQ\EGSOCPBD|Kind=1|AlternatePart=
+Variation17=Designator=MARKPOINT1800|UniqueId=\WSCCPRYW\OYTFJURZ|Kind=0|AlternatePart=
+Variation18=Designator=MARKPOINT1801|UniqueId=\WSCCPRYW\ONQXBLOJ|Kind=0|AlternatePart=
+Variation19=Designator=MARKPOINT1802|UniqueId=\WSCCPRYW\GXUMUYLM|Kind=0|AlternatePart=
+Variation20=Designator=MARKPOINT1803|UniqueId=\WSCCPRYW\RLZDRLFH|Kind=0|AlternatePart=
 ParamVariationCount=0
 
 [Parameter1]
